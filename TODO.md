@@ -92,6 +92,7 @@ No dedicated topic for this integration. Once the 10 integrations claimed on
   request / a restart.
 - The setConfig of the buttons comes back through `onConfigUpdated`:
   `configure()` only reconnects when the host, port or key changed.
+- 2026-12-08 — Logo: permitted; https://phoscon.de/en/misc/imprint only has a general copyright clause on the site content, none about logos; logo = https://phoscon.de/img/phoscon-logo128x.svg (header of https://phoscon.de/, white logo on a dark card, top-right corner); holder read in the imprint ('phoscon is a brand of: dresden elektronik ingenieurtechnik gmbh').
 
 ## Next patch
 

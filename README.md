@@ -83,3 +83,5 @@ pydeconz; no code copied. Color conversions follow the Gladys core.
 ## License
 
 Apache-2.0.
+
+Phoscon and its logo are trademarks of dresden elektronik ingenieurtechnik gmbh. This integration is unofficial and is not affiliated with, endorsed or sponsored by dresden elektronik ingenieurtechnik gmbh.

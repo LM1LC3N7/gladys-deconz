@@ -103,3 +103,5 @@ buttons, prefer the scene trigger.
   container).
 - **Find the gateway finds nothing**: some setups (Docker, VLANs) do not answer
   SSDP; type the address by hand.
+
+Phoscon and its logo are trademarks of dresden elektronik ingenieurtechnik gmbh. This integration is unofficial and is not affiliated with, endorsed or sponsored by dresden elektronik ingenieurtechnik gmbh.

@@ -107,3 +107,5 @@ pour plusieurs boutons, préférez le déclencheur de scène.
   non publié par le conteneur deCONZ).
 - **Trouver la passerelle ne trouve rien** : certaines installations (Docker,
   VLAN) ne répondent pas au SSDP ; saisissez l'adresse à la main.
+
+Phoscon et son logo sont des marques de dresden elektronik ingenieurtechnik gmbh. Cette intégration est non officielle, sans lien avec dresden elektronik ingenieurtechnik gmbh ni approuvée par dresden elektronik ingenieurtechnik gmbh.
